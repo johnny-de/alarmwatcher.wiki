@@ -51,10 +51,22 @@ Alarmwatcher is now running on [http://localhost:3777/](http://localhost:3777/).
 
 
 # How to use
-* verweis auf API-docs, aber auch nochmal kurze zusammenfassug geben
+For detailed API documentation, please refer to the Swagger documentation available at `/api-docs/` after installing AlarmWatcher. This interactive documentation allows you to test the http API endpoints directly within your browser.
 
-# Set timezone
-* Uhrzeitformat und Umrechnung erfolgt auf Basis der Einstellungen des Browser. Wenn anders sein soll, dann bitte im Browser umstellen (Link einfügen, wie es bei den größten geht)
+The AlarmWatcher API provides several endpoints for managing alarms. Here’s a brief overview of the most important functions:
+
+## Key Endpoints
+* **Get Server Time:** `/api/serverTime` (GET) - Returns the current server time as a UNIX timestamp.
+* **Raise Alarm:** `/api/raiseAlarm` (GET) - Requires alarm_id and alarm_class. Confirms alarm insertion.
+* **Acknowledge Alarm:** `/api/ackAlarm` (GET) - Requires alarm_id. Confirms acknowledgment of the alarm.
+* **Clear Alarm:** `/api/clearAlarm` (GET) - Requires alarm_id. Confirms deletion of the alarm.
+* **Get Alarms:** `/api/getAlarms` (GET) - Returns a JSON array of alarms. Optional filters: alarm_id, before, after.
+
+# Adjust time or timezone
+The time and timezone used by AlarmWatcher is determined by the timezone settings of the PC on which it is opened. To adjust the displayed time, simply modify the settings on your computer.
+
+# Change Date and Time Format
+The date and time format is defined by the browser settings. In most modern browsers, this is reflected by the language used. To change the date and time format, simply adjust the language settings in your browser, and AlarmWatcher will adapt accordingly.
 
 # Use Darkmode
-* Änhlich mit Darkmode. Ach hier wird die Einstellung des Browsers übernommen.
+The dark mode setting is also defined by your browser preferences. To enable or disable dark mode, modify the browser settings as needed.

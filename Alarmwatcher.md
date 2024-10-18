@@ -1,12 +1,3 @@
-# Alarmwatcher
-* How to install
-  * Docker
-  * Non-Docker
-* How to use
-* Set timezone
-* Use Darkmode
-* FAQ
-
 # How to install
 ## Docker
 

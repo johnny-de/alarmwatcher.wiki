@@ -9,7 +9,7 @@ Alarmwatcher is now running on [http://localhost:3777/](http://localhost:3777/).
 ### Requirements
 
 * Platform:
-  * Major Linux distros such as Debian and Ubuntu etc.
+  * Major Linux distros such as Debian, Ubuntu etc.
   * Windows 10 (x64), Windows Server 2012 R2 (x64) or higher
 * [Node.js](https://nodejs.org/) - tested for v20.17.0
 * [npm](https://www.npmjs.com/) - tested for v10.8.2

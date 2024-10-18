@@ -12,7 +12,7 @@ Alarmwatcher is now running on [http://localhost:3777/](http://localhost:3777/).
   * Major Linux distros such as Debian and Ubuntu etc.
   * Windows 10 (x64), Windows Server 2012 R2 (x64) or higher
 * [Node.js](https://nodejs.org/) - tested for v20.17.0
-* [npm](https://www.npmjs.com/) - tested for 10.8.2
+* [npm](https://www.npmjs.com/) - tested for v10.8.2
 * [Git](https://git-scm.com/)
 * [pm2](https://pm2.keymetrics.io/)
 
@@ -35,13 +35,7 @@ Alarmwatcher is now running on [http://localhost:3777/](http://localhost:3777/).
 * verweis auf API-docs, aber auch nochmal kurze zusammenfassug geben
 
 # Set timezone
+* Uhrzeitformat und Umrechnung erfolgt auf Basis der Einstellungen des Browser. Wenn anders sein soll, dann bitte im Browser umstellen (Link einfügen, wie es bei den größten geht)
 
 # Use Darkmode
-
-# FAQ
-
-
-# NOTIZEN
-* Uhrzeitformat und Umrechnung erfolgt auf Basis der Einstellungen des Browser. Wenn anders sein soll, dann bitte im Browser umstellen (Link einfügen, wie es bei den größten geht)
 * Änhlich mit Darkmode. Ach hier wird die Einstellung des Browsers übernommen.
-* 'How to Install' sollte identisch zu uptimekuma sein und kann von dort übernommen werden

@@ -1,7 +1,7 @@
 # How to install
 ## Docker
 
-    docker run -d --restart=always -p 3777:3777 -v alarmwatcher_data:/app/data --name alarmwatcher johnnyde/alarmwatcher:latest
+    docker run -d --restart=always -p 3777:3777 -v alarmwatcher_data:/usr/src/app --name alarmwatcher johnnyde/alarmwatcher:latest
 
 Alarmwatcher is now running on [http://localhost:3777/](http://localhost:3777/).
 

@@ -67,6 +67,7 @@ AlarmWatcher supports browser notifications to alert you about important events 
 
 Since AlarmWatcher uses HTTP (not HTTPS), some browsers require you to manually enable notifications in their settings.
 
+<img src="https://raw.githubusercontent.com/johnny-de/data/refs/heads/main/alarmwatcher/notification.PNG" alt="Browser notification" width="300"/>
 
 
 # Adjust time or timezone

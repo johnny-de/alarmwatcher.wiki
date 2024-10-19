@@ -47,6 +47,17 @@ npm install pm2 -g && pm2 install pm2-logrotate
 # Start server
 pm2 start server.js --name alarmwatcher
 ```
+
+Here are some handy commands for managing your PM2 processes:
+
+```
+# Monitor current console output:
+pm2 monit
+
+# Enable automatic startup:
+pm2 save && pm2 startup
+```
+
 Alarmwatcher is now running on [http://localhost:3777/](http://localhost:3777/).
 
 

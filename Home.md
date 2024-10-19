@@ -44,7 +44,7 @@ npm run setup
 # Install PM2 if you don't have it:
 npm install pm2 -g && pm2 install pm2-logrotate
 
-# Start Server
+# Start server
 pm2 start server.js --name alarmwatcher
 ```
 Alarmwatcher is now running on [http://localhost:3777/](http://localhost:3777/).

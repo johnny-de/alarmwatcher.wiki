@@ -25,7 +25,7 @@ If you prefer a manual setup, you can install AlarmWatcher without Docker by fol
 Before installing, make sure your system meets the following requirements:
 
 * **Platform**:
-  * x64-based systems running major Linux distributions such as Debian, Ubuntu, etc.
+  * major Linux distributions such as Debian, Ubuntu, etc.
   * Windows 10 or Windows Server 2012 R2 or higher
 * [Node.js](https://nodejs.org/) - tested with version 20.17.0
 * [npm](https://www.npmjs.com/) - tested with version 10.8.2

@@ -1,5 +1,3 @@
-# AlarmWatcher Screenshots
-
 Below are the screenshots for AlarmWatcher in different modes and devices.
 
 ## Desktop Mode

@@ -61,7 +61,7 @@ The AlarmWatcher API provides several endpoints for managing alarms. Here’s a 
 * **Get Alarms:** `/api/getAlarms` (GET) - Returns a JSON array of alarms. Optional filters: alarm_id, before, after.
 
 # Enable notification
-AlarmWatcher supports browser notifications to alert you about important events in real time. However, due to browser security settings, notifications are only allowed when AlarmWatcher is accessed through `http://localhost:3777/`. Accessing the application from a different device on your network or using an external URL will prevent notifications from functioning.
+AlarmWatcher supports browser notifications to alert you about new alarms in real time. However, due to browser security settings, notifications are only allowed when AlarmWatcher is accessed through `http://localhost:3777/`. Accessing the application from a different device on your network or using an external URL will prevent notifications from functioning.
 
 Since AlarmWatcher uses HTTP (not HTTPS), some browsers require you to manually enable notifications in their settings.
 

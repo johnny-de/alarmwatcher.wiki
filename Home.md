@@ -51,7 +51,7 @@ Alarmwatcher is now running on [http://localhost:3777/](http://localhost:3777/).
 
 
 # How to use
-For detailed API documentation, please refer to the Swagger documentation available at `/api-docs/` after installing AlarmWatcher. This interactive documentation allows you to test the http API endpoints directly within your browser.
+For detailed API documentation, please refer to the Swagger documentation available at `http://localhost:3777/api-docs/` after installing AlarmWatcher. This interactive documentation allows you to test the http API endpoints directly within your browser.
 
 The AlarmWatcher API provides several endpoints for managing alarms. Here’s a brief overview of the most important functions:
 

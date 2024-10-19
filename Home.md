@@ -1,12 +1,12 @@
-# How to Install
+# How to install
 AlarmWatcher can be installed either using Docker for a quick and easy setup or manually using the non-Docker method. Follow the instructions below based on your preferred installation approach.
 
-## Docker Installation
+## Docker installation
 
 Docker is the fastest way to get AlarmWatcher up and running with minimal configuration.
 
 > [!NOTE]  
-> AlarmWatcher supports only x64 systems. 32-bit systems are not compatible with the Docker setup.
+> AlarmWatcher supports only x64 systems. 32-bit systems are not compatible.
 
 To install via Docker, simply run the following command:
 
@@ -14,7 +14,7 @@ To install via Docker, simply run the following command:
 
 Once the container is up and running, you can access AlarmWatcher by navigating to [http://localhost:3777/](http://localhost:3777/).
 
-## Non-Docker Installation
+## Non-Docker installation
 If you prefer a manual setup, you can install AlarmWatcher without Docker by following the steps below.
 
 ### Requirements
@@ -24,7 +24,7 @@ If you prefer a manual setup, you can install AlarmWatcher without Docker by fol
 
 Before installing, make sure your system meets the following requirements:
 
-* **Platform**:
+* Platform:
   * major Linux distributions such as Debian, Ubuntu, etc.
   * Windows 10 or Windows Server 2012 R2 or higher
 * [Node.js](https://nodejs.org/) - tested with version 20.17.0
@@ -71,8 +71,8 @@ Since AlarmWatcher uses HTTP (not HTTPS), some browsers require you to manually 
 # Adjust time or timezone
 The time and timezone used by AlarmWatcher is determined by the timezone settings of the PC on which it is opened. To adjust the displayed time, simply modify the settings on your computer.
 
-# Change Date and Time Format
+# Change date and time format
 The date and time format is defined by the browser settings. In most modern browsers, this is reflected by the language used. To change the date and time format, simply adjust the language settings in your browser, and AlarmWatcher will adapt accordingly.
 
-# Use Darkmode
+# Use darkmode
 The dark mode setting is also defined by your browser preferences. To enable or disable dark mode, modify the browser settings as needed.

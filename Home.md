@@ -29,8 +29,8 @@ Before installing, make sure your system meets the following requirements:
   * Windows 10 or Windows Server 2012 R2 or higher
 * [Node.js](https://nodejs.org/) - tested with version 20.17.0
 * [npm](https://www.npmjs.com/) - tested with version 10.8.2
-* [Git](https://git-scm.com/) for version control
-* [pm2](https://pm2.keymetrics.io/) for process management
+* [Git](https://git-scm.com/)
+* [pm2](https://pm2.keymetrics.io/)
 
 ### Installation
 

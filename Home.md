@@ -54,8 +54,6 @@ Alarmwatcher is now running on [http://localhost:3777/](http://localhost:3777/).
 For detailed API documentation, please refer to the Swagger documentation available at `http://localhost:3777/api-docs/` after installing AlarmWatcher. This interactive documentation allows you to test the http API endpoints directly within your browser.
 
 The AlarmWatcher API provides several endpoints for managing alarms. Here’s a brief overview of the most important functions:
-
-## Key Endpoints
 * **Get Server Time:** `/api/serverTime` (GET) - Returns the current server time as a UNIX timestamp.
 * **Raise Alarm:** `/api/raiseAlarm` (GET) - Requires alarm_id and alarm_class. Confirms alarm insertion.
 * **Acknowledge Alarm:** `/api/ackAlarm` (GET) - Requires alarm_id. Confirms acknowledgment of the alarm.

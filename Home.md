@@ -10,7 +10,7 @@ Docker is the fastest way to get AlarmWatcher up and running with minimal config
 
 To install via Docker, simply run the following command:
 
-    docker run -d --restart=always -p 3777:3777 -v alarmwatcher_data:/usr/src/app --name alarmwatcher johnnyde/alarmwatcher:latest
+    docker run -d --restart=always -p 3777:3777 -v alarmwatcher_data:/usr/src/app/secrets --name alarmwatcher johnnyde/alarmwatcher:latest
 
 Once the container is up and running, you can access AlarmWatcher by navigating to [http://localhost:3777/](http://localhost:3777/).
 

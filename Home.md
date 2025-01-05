@@ -1,3 +1,5 @@
+_INTERNE NOTIZEN: DURATION wird immer überschrieben bei neuem raise | delay wird nie überschrrieben, sondern nur gesetzt, wenn keins vorhanden ist | alarme mit ACK können mit gleicher oder höhere PRIO überschrieben werden, falls die PRIO niedriger ist, dann wird dieser wert gespeichert und übernommen sobald quttiert wird_
+
 # How to install
 AlarmWatcher can be installed either using Docker for a quick and easy setup or manually using the non-Docker method. Follow the instructions below based on your preferred installation approach.
 
